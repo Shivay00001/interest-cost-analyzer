@@ -1,5 +1,7 @@
 # Interest Cost Analyzer
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Simple + compound interest on a borrowing, an EMI-style monthly reducing-balance breakdown, and total interest vs principal — so you can see what a loan really costs.
 
 ## Run
